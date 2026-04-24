@@ -63,7 +63,7 @@ function Project() {
         <h2>FEM Analysis With Three Cargo Holds, To Assess Global And Local Hull Strength</h2>
 
         <p className="project-intro">
-          This project performs finite element analysis of a bulk carrier with three cargo holds to assess both global and local hull strength. It includes scantling development in Mars2000, CAD in AUTOCAD, FE modeling in FEMAP, meshing, and application of cargo, hydrostatic, stillwater, and wave induced loads. The structure was then evaluated under sagging and hogging cases by studying stress distribution, deformation, and critical hot spot regions.
+          This project performs finite element analysis of an oil tanker with three cargo holds to assess both global and local hull strength. It includes scantling development in Mars2000, CAD in AUTOCAD, FE modeling in FEMAP, meshing, and application of cargo, hydrostatic, stillwater, and wave induced loads. The structure was then evaluated under sagging and hogging cases by studying stress distribution, deformation, and critical hot spot regions.
         </p>
 
         <img src={Picture1CH} className="hero-image" />
@@ -73,7 +73,7 @@ function Project() {
             <div className="detail-block">
               <h3>Scope</h3>
               <p>
-                This project focuses on the local and global strength assessment of a bulk carrier with three cargo holds. It covers preliminary scantling development, finite element modeling, and structural evaluation under stillwater and extreme design wave loading conditions.
+                This project focuses on the local and global strength assessment of an oil tanker with three cargo holds. It covers preliminary scantling development, finite element modeling, and structural evaluation under stillwater and extreme design wave loading conditions.
               </p>
             </div>
 
